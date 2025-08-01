@@ -1,16 +1,39 @@
-<<<<<<< HEAD
-# StudyClub
-=======
-# React + Vite
+# 📚 Book Management – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the **frontend** for the Book Management web application. It allows users to authenticate, view genres and books, create clubs, and interact with a book club system through a user-friendly React interface styled with Tailwind CSS.
 
-Currently, two official plugins are available:
+> ✅ Backend Repository: [BookManagement-backend](https://github.com/Ruchiraghav/BookManagement-backend.git)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features Implemented
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> f53f522 (first commit)
+- 🔐 **User Authentication** (Register, Login with JWT)
+- 🎨 **Modern UI** with Tailwind CSS
+- 📚 **Genre Management**
+  - Create, Read, Update, Delete
+- 📘 **Book Management**
+  - Add Books linked to Genres
+- 👥 **Club Management**
+  - Create and list book clubs with genre and creator
+- 📂 **Modular Components** for reusability
+- 🌐 **Axios-based API Integration**
+- ✅ **Protected Routes** using auth middleware
+
+---
+
+## 🛠️ Tech Stack
+
+| Frontend | Description |
+|----------|-------------|
+| React    | JavaScript UI Library |
+| Vite     | Fast dev server & bundler |
+| Tailwind CSS | Utility-first styling |
+| Axios    | For API calls |
+| React Router | Routing/navigation |
+| dotenv   | Environment config |
+
+---
+
+
+
